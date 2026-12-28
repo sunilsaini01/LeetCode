@@ -207,5 +207,6 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0184-department-highest-salary](https://github.com/sunilsaini01/Leetcode/tree/main/0184-department-highest-salary/) | Medium |
+| [0550-game-play-analysis-iv](https://github.com/sunilsaini01/Leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/sunilsaini01/Leetcode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 <!---LeetCode Topics End-->
