@@ -49,6 +49,7 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 | [1025-divisor-game](https://github.com/sunilsaini01/Leetcode/tree/main/1025-divisor-game/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/sunilsaini01/Leetcode/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/sunilsaini01/Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/sunilsaini01/Leetcode/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sunilsaini01/Leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/sunilsaini01/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
 ## Brainteaser
