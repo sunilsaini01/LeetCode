@@ -40,6 +40,7 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 | [0069-sqrtx](https://github.com/sunilsaini01/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/sunilsaini01/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/sunilsaini01/Leetcode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
+| [0202-happy-number](https://github.com/sunilsaini01/Leetcode/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/sunilsaini01/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/sunilsaini01/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/sunilsaini01/Leetcode/tree/main/0268-missing-number/) | Easy |
@@ -156,6 +157,7 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/sunilsaini01/Leetcode/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/sunilsaini01/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/sunilsaini01/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/sunilsaini01/Leetcode/tree/main/0268-missing-number/) | Easy |
@@ -171,6 +173,7 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sunilsaini01/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/sunilsaini01/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunilsaini01/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0202-happy-number](https://github.com/sunilsaini01/Leetcode/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sunilsaini01/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/sunilsaini01/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/sunilsaini01/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
@@ -210,4 +213,8 @@ To improve problem-solving skills and build strong DSA fundamentals for intervie
 | [0184-department-highest-salary](https://github.com/sunilsaini01/Leetcode/tree/main/0184-department-highest-salary/) | Medium |
 | [0550-game-play-analysis-iv](https://github.com/sunilsaini01/Leetcode/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/sunilsaini01/Leetcode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/sunilsaini01/Leetcode/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
